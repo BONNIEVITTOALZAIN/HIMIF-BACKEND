@@ -18,9 +18,12 @@ class User extends Authenticatable
      * @var array<int, string>
      */
     protected $fillable = [
-        'name',
+        'nama',
+        'nim',
         'email',
         'password',
+        'role',
+        'status',
     ];
 
     /**
@@ -32,6 +35,11 @@ class User extends Authenticatable
         'password',
         'remember_token',
     ];
+
+    public function anggota()
+    {
+        return $this->hasOne(Anggota::class);
+    }
 
     /**
      * Get the attributes that should be cast.
