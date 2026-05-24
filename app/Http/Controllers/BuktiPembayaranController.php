@@ -79,10 +79,6 @@ class BuktiPembayaranController extends Controller
         ], 200);
     }
 
-    /**
-     * DELETE /bukti-pembayaran/{id}
-     * Hapus bukti pembayaran
-     */
     public function destroy($id)
     {
         $bukti = BuktiPembayaran::findOrFail($id);
